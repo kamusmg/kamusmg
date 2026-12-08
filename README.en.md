@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">Português</a></p>
 
-<a href="https://samuelkamus.pages.dev/en/"><img src="midia/livros.webp" width="100%" alt="Five animated books made in Python: The Odyssey, The Hunchback of Notre-Dame, Moby Dick, The Book of Five Rings and Dracula"></a>
+<a href="https://samuelkamus.pages.dev/en/"><img src="midia/livros.webp" width="100%" alt="Five animated books made in Python: Around the World in Eighty Days, The Hunchback of Notre-Dame, Moby Dick, The Book of Five Rings and Dracula"></a>
 
 # I build AI that stays live.
 

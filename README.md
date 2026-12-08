@@ -1,6 +1,6 @@
 <p align="right"><a href="README.en.md">English</a></p>
 
-<a href="https://samuelkamus.pages.dev"><img src="midia/livros.webp" width="100%" alt="Cinco livros animados em Python: A Odisseia, O Corcunda de Notre-Dame, Moby Dick, O Livro dos Cinco Anéis e Drácula"></a>
+<a href="https://samuelkamus.pages.dev"><img src="midia/livros.webp" width="100%" alt="Cinco livros animados em Python: A Volta ao Mundo em 80 Dias, O Corcunda de Notre-Dame, Moby Dick, O Livro dos Cinco Anéis e Drácula"></a>
 
 # Faço IA que fica no ar.
 
