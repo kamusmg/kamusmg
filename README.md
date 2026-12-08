@@ -1,27 +1,39 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d00,50:ff8a1e,100:ffc861&height=200&section=header&text=Samuel%20Kamus&fontSize=64&fontColor=0d1117&animation=fadeIn&fontAlignY=36&desc=Engenheiro%20de%20IA&descSize=22&descAlignY=58" alt="Samuel Kamus, Engenheiro de IA" />
+<p align="right"><a href="README.en.md">English</a></p>
 
-Construo sistemas de IA que trabalham de verdade: live que vira vídeo pronto, IA que conversa com o chat e bots que ficam no ar 24/7.
-Programo com agentes de IA todo dia, e só entrego o que passou nos testes.
+<a href="https://samuelkamus.pages.dev"><img src="midia/livros.webp" width="100%" alt="Cinco livros animados em Python: A Odisseia, O Corcunda de Notre-Dame, Moby Dick, O Livro dos Cinco Anéis e Drácula"></a>
 
-**[Portfólio](https://samuelkamus.pages.dev)** · **[YouTube](https://www.youtube.com/@KamusMG)** · **[Twitch](https://www.twitch.tv/kamusmg)**
+# Faço IA que fica no ar.
 
-### No ar hoje
+Sou engenheiro de IA em Minas Gerais. Construo bots e automações que rodam sozinhos, com teste automático e outro modelo pronto para assumir quando um falha. Programo com Claude Code todo dia.
 
-| Projeto | O que faz | Feito com |
+**[Ver o portfólio](https://samuelkamus.pages.dev)** · **[Conversar com a Puck](https://samuelkamus.pages.dev/#puck)** · [YouTube](https://www.youtube.com/@KamusMG) · [Twitch](https://www.twitch.tv/kamusmg)
+
+## Fale com a minha IA agora
+
+<a href="https://samuelkamus.pages.dev/#puck"><img src="midia/puck.webp" width="150" align="left" alt="A Puck falando, em pixel art"></a>
+
+Esta é a Puck, a IA da minha live. No portfólio ela **responde de verdade** ao que você escrever, em português ou inglês.
+
+Conte o que você quer automatizar, ou tente quebrar ela. Se eu estiver ao vivo, a resposta aparece na transmissão.
+
+<br clear="left">
+
+## No ar hoje
+
+| Projeto | O que faz | Para o seu projeto |
 |---|---|---|
-| **ClipesMaestro** (privado) | Ouve a live inteira, acha os momentos, corta, legenda e confere a qualidade. Também desenha vídeo animado em código. Mais de 1.100 testes. | Python, Whisper, FFmpeg, Colab |
-| **Puck da Twitch** (privado) | IA que conversa com o chat, lembra de quem participa e voa na tela da live. Mais de 700 testes. | TypeScript, Supabase, NVIDIA NIM, Gemini |
-| **KamusBot** (privado) | Cuida do Discord da comunidade: aviso de live, clipes, salas de voz e RPG de Dota. | TypeScript, Discord.js, Supabase |
-| **Puck de mesa** (privado) | Uma plaquinha com rosto e voz que reage ao que acontece no PC. | ESP32-S3, C++, Python |
+| **Puck da Twitch** | Conversa com o chat, lembra das pessoas e muda de humor. 900+ testes e uma bateria de ataques. | Atendimento com IA que troca de modelo sozinho e resiste a quem tenta enganar |
+| **ClipesMaestro** | Transforma live em Short e livro em animação, tudo em código. 1.100+ testes. | Um processo de muitas etapas que confere o próprio resultado |
+| **KamusBot** | Cuida do Discord da comunidade: avisos, clipes e salas de voz. | Um serviço ligado dia e noite, com gente de verdade usando |
+| **Puck de mesa** | Plaquinha ESP32 com rosto e voz, que reage ao que acontece no PC. | Do firmware ao programa que decide |
 
-### Código aberto
+O código desses quatro é privado.
 
-- **[modo-economico](https://github.com/kamusmg/modo-economico):** plugin do Claude Code em que uma conversa decide e as outras executam.
-- **[fantasy-ti-2026](https://github.com/kamusmg/fantasy-ti-2026):** calculadora do Fantasy de Dota, com dados e testes abertos. [Abrir o site](https://dota2fantasy.pages.dev).
-- **[nvidia-bright-cursor-fix](https://github.com/kamusmg/nvidia-bright-cursor-fix):** conserta o cursor estourado em jogos com placa NVIDIA no Windows 11.
+## Código aberto
 
-### Ferramentas
+- **[modo-economico](https://github.com/kamusmg/modo-economico):** põe ordem nos agentes do Claude Code. Uma conversa decide, as outras buscam, executam e revisam.
+- **[nvidia-bright-cursor-fix](https://github.com/kamusmg/nvidia-bright-cursor-fix):** conserta o cursor estourado em jogos com um comando.
 
-![Python, TypeScript, JavaScript, React, Node.js, Supabase, Cloudflare, Git e GitHub](https://skillicons.dev/icons?i=python,ts,js,react,nodejs,supabase,cloudflare,git,github)
+## Ferramentas
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc861,50:ff8a1e,100:ff2d00&height=100&section=footer" alt="" />
+Python, TypeScript, Claude Code, Supabase, Cloudflare, FFmpeg, Whisper, NVIDIA NIM, Gemini, C++ (ESP32)
