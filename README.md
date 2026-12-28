@@ -4,9 +4,21 @@
 
 # Faço IA que fica no ar.
 
-Sou engenheiro de IA em Minas Gerais. Construo bots e automações que rodam sozinhos, com teste automático e outro modelo pronto para assumir quando um falha. Programo com Claude Code todo dia.
+Sou Samuel Kamus, engenheiro de IA em Minas Gerais. Transformo livro em desenho animado, recupero filme antigo de família, corto live e podcast em vídeos curtos e construo bots e automações que rodam sozinhos. Programo com Claude Code todo dia.
 
 **[Ver o portfólio](https://samuelkamus.pages.dev)** · **[Conversar com a Puck](https://samuelkamus.pages.dev/#puck)** · [YouTube](https://www.youtube.com/@KamusMG) · [Twitch](https://www.twitch.tv/kamusmg)
+
+## O que eu faço para você
+
+| Serviço | O que você recebe |
+|---|---|
+| **[Animação de livro e história](https://samuelkamus.pages.dev/animacao-de-livro-e-historia/)** | Seu livro, conto ou livro infantil vira desenho animado com narração, num estilo só dele. 27 livros já animados. |
+| **[Restauração de filme antigo](https://samuelkamus.pages.dev/restaurar-filme-antigo-de-familia/)** | O filme da família sem poeira nem riscos, com os rostos nítidos de novo. |
+| **[Cortes de live e podcast](https://samuelkamus.pages.dev/cortes-de-live-e-podcast/)** | Você manda o link e recebe vídeos curtos em pé, com legenda. |
+| **[Edição de vídeo](https://samuelkamus.pages.dev/editor-de-video-com-ia/)** | Vídeo longo, documentário ou vídeo explicativo, em português ou inglês. |
+| **[Automação e assistente de IA](https://samuelkamus.pages.dev/engenheiro-de-ia-para-pequena-empresa/)** | A tarefa que você repete todo dia, feita sozinha, ou um assistente que responde no chat. |
+
+Escreva duas linhas sobre o que precisa: preço e data chegam antes de começar. **[Ver exemplos em vídeo](https://samuelkamus.pages.dev/exemplos/)**
 
 ## Fale com a minha IA agora
 

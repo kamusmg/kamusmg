@@ -4,9 +4,21 @@
 
 # I build AI that stays live.
 
-I'm an AI engineer in Brazil (UTC-3). I build bots and automations that run on their own, with automated tests and a second model ready to take over when one fails. I work with Claude Code every day.
+I'm Samuel Kamus, an AI engineer in Brazil (UTC-3). I turn books into cartoons, restore old family films, cut streams and podcasts into short videos, and build bots and automations that run on their own. I work with Claude Code every day.
 
 **[See the portfolio](https://samuelkamus.pages.dev/en/)** · **[Talk to Puck](https://samuelkamus.pages.dev/en/#puck)** · [YouTube](https://www.youtube.com/@KamusMG) · [Twitch](https://www.twitch.tv/kamusmg)
+
+## What I can do for you
+
+| Service | What you get |
+|---|---|
+| **[Book and story animation](https://samuelkamus.pages.dev/en/book-and-story-animation/)** | Your book, tale or picture book becomes a narrated cartoon in its own style. 27 books animated so far. |
+| **[Old family film restoration](https://samuelkamus.pages.dev/en/old-family-film-restoration/)** | The family film without dust or scratches, with the faces clear again. |
+| **[Stream and podcast clips](https://samuelkamus.pages.dev/en/stream-and-podcast-clips/)** | You send the link and get short vertical videos with captions. |
+| **[Video editing](https://samuelkamus.pages.dev/en/ai-video-editor/)** | Long videos, documentaries and explainers, in English or Portuguese. |
+| **[Automation and AI assistants](https://samuelkamus.pages.dev/en/ai-engineer-for-small-business/)** | The task you repeat every day, done by itself, or an assistant that answers in chat. |
+
+Write two lines about what you need: the price and the date come before anything starts. **[See video examples](https://samuelkamus.pages.dev/examples/)**
 
 ## Talk to my AI right now
 
